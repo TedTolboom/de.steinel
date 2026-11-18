@@ -58,7 +58,7 @@ compose files). One commit per step, on a branch from `SDK3`.
 | 3 | Shared base class `lib/SteinelDevice.js`; the drivers become thin subclasses, the L 810 adds `dim` |
 | 4 | L 810 LED iHF: `onoff` on `SWITCH_MULTILEVEL` |
 | 5 | Flow cards: `deprecated`, driver filter, run listeners once in `app.js` with `args.device`, triggers once and only on a change, `.catch()` |
-| 6 | Setting ranges (`min` / `max` from the manuals) |
+| 6 | Setting ranges: the `attr` min / max of all number settings already match the manuals (correction of the review); add `step: 1` (integers only) |
 | 7 | Small fixes: `slave_mode` hint, class name, IS 140-2 pairing text, hint of parameter 1, `wakeUpInterval` removed |
 | 8 | Changelog, version 1.3.0, `homey app validate --level publish`, publish to test, testers in topic 167, then live; close PR #18 |
 
@@ -94,7 +94,7 @@ Test without a device after every step: validate, lint, the app starts on Node 2
 | Item | Status | Notes |
 | --- | --- | --- |
 | Shared base class `lib/SteinelDevice.js` | moved to release 1 | the four drivers are copies; one class with the common capabilities and flow handling, the L 810 LED iHF adds `dim`. Flow card handling moves to the app / driver `onInit` |
-| Setting ranges ❗ #16 | moved to release 1 | no `number` setting has `min` / `max`: Homey accepts decimals and out-of-range values, which the device rejects or interprets differently (a likely cause of #16 "settings cannot be saved"). Ranges from the manuals: 1 light duration 5 – 900 s, 2 threshold 0 (learn sequence) or 2 – 2000 lux, 3 night dim −1 (whole night) or 0 – 60 min, 4 range 100 – 500 cm, 5 sensitivity 2 – 100 %, 6 interval 0 or 5 – 120 min, 15 sequence time 10 – 50 (0.1 s), 10 – 14 / 16 0 – 209 or 255 (time code 1 – 100 s, 101 – 200 min, 201 – 209 h; 210 – 254 reserved). Signed (the default) is correct: every 1-byte value stays below 128 or is −1 |
+| Setting ranges ❗ #16 | ✅ release 1 | **Correction (2026-11-18):** the review missed the `attr` objects; every number setting has `attr.min` / `attr.max` since the decompose of 2019, and all ranges match the manuals: 1 light duration 5 – 900 s, 2 threshold 0 – 2000 lux (0 learn sequence; 1 not valid), 3 night dim −1 – 60 min, 4 range 100 – 500 cm, 5 sensitivity 2 – 100 %, 6 interval 0 – 120 min (1 – 4 not valid), 15 sequence time 10 – 50 (0.1 s), 10 – 14 / 16 0 – 255 (time code 1 – 100 s, 101 – 200 min, 201 – 209 h; 210 – 254 reserved). Only `step: 1` was missing (Homey accepted decimals). Signed (the default) is correct: every 1-byte value stays below 128 or is −1. Out-of-range values are therefore not the cause of #16 |
 | Parameter set per model | ✅ checked | the parameter numbers, sizes and defaults of all four drivers match the manuals (see [Manual check](#manual-check-2026-11-17)); the differences with Z-Wave JS are errors in Z-Wave JS. No change needed |
 | Light behaviour (parameter 9) | open | values 0 – 4 match the bit field of the manual (bit 0 slave, bit 1 central unit check, bit 2 "stupid" = permanently on). Labels "Slave mode" / "Stupid mode" → "External control" / "Permanently on"; the hint should say that the device stops using its own sensor in modes 1, 3 and 4 |
 | Night dim "whole night" | open | −1 in the manual (signed byte, = 255 in Z-Wave JS); a dropdown "off / whole night / minutes" or a hint is clearer than a number field |
@@ -213,7 +213,7 @@ with the forum search (2563, 9644, 11520, 13702, 15982, 17697, 18293, 18537, 222
 | Lamp state not updated when the motion switches the lamp | 167 #35 | release 2 "Lamp state from Basic" |
 | Motion detected all the time / every 5 s (IS 140-2) | 167 #11, #68; 15982; 138524 (a spider on the sensor) | device / mounting; FAQ: sensitivity (parameter 5), the potentiometer overrides the setting |
 | Settings overwritten by the potentiometer after a power cut | 167 #22; 18293 #5 – #6 | device behaviour (manual, Steinel answer in 18293 #6); in the hints already, add to the FAQ |
-| Settings cannot be saved | 13702 (solved by the user), GitHub #16 | release 2 "Setting ranges" |
+| Settings cannot be saved | 13702 (solved by the user), GitHub #16 | ranges were already correct; `step: 1` in release 1. Cause unknown, 🔍 with a device |
 | Inclusion fails / "already added" / `TRANSMIT_COMPLETE_NO_ROUTE` | 167 #13, #69, #77, #79, #81, #82; 9644, 11520, 40101, 48136 | include next to Homey (no network wide inclusion), exclude first, the dial: Set → 0 (middle), not the left end (48136 #4); IS 140-2 black / brown wires swapped (11520). Pairing texts and FAQ (release 2) |
 | Turn motion detection on / off by flow | 167 #23, #51; 27171 | optional, action cards for parameter 9 / 16 |
 | MotionSwitch LED | 167 #28, #29, #70 | optional, needs a device |
@@ -243,7 +243,7 @@ Adopt critically, in the app's structure (see the Aqara rule for reference code)
 | 🔍 XLED home 2 paired as IS 140-2 | topic 167 #60 (2020): the app recognised an XLED home 2 as IS 140-2. The ids differ (IS 140-2 type 2 / id 6770, XLED type 1 / id 6771); check the manufacturer specific report of an XLED (an XLED with product type 2?) |
 | ❗ #19 second IS 140-2 not included | `TRANSMIT_COMPLETE_NO_ROUTE` is a mesh / inclusion problem (no route to the node), not the app. Answer with: include close to Homey, exclude first (a device that was in another network), heal |
 | ❗ #9 luminance / motion missing on an IS 140-2 | the reporter checked with another controller and blames the device (2023-10-31); close after release 2 (reports, endpoints) |
-| ❗ #16 settings cannot be saved | close after release 2 (setting ranges) unless it remains on a device |
+| ❗ #16 settings cannot be saved | the same problem in forum topic 13702 was solved by the user; ask the reporter (2019) whether it still occurs on Homey Pro 2023 with v1.3.0, otherwise close |
 | `homey-log` / Sentry | if crash reporting is wanted later: the current Homey way, not `homey-log` 1.x |
 | Homey CLI | 4.4.0 installed, 4.6.3 latest |
 | eslint 9 / `eslint-config-athom` 4 | together with the other apps, not per app (Frient: peer dependency conflict) |

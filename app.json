@@ -277,7 +277,8 @@
           },
           "attr": {
             "min": 5,
-            "max": 900
+            "max": 900,
+            "step": 1
           },
           "type": "number"
         },
@@ -300,7 +301,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 2000
+            "max": 2000,
+            "step": 1
           },
           "type": "number"
         },
@@ -323,7 +325,8 @@
           },
           "attr": {
             "min": 2,
-            "max": 100
+            "max": 100,
+            "step": 1
           },
           "type": "number"
         },
@@ -346,7 +349,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 120
+            "max": 120,
+            "step": 1
           },
           "type": "number"
         },
@@ -442,7 +446,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -465,7 +470,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -488,7 +494,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -511,7 +518,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -534,7 +542,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -557,7 +566,8 @@
           },
           "attr": {
             "min": 10,
-            "max": 50
+            "max": 50,
+            "step": 1
           },
           "type": "number"
         },
@@ -580,7 +590,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         }
@@ -694,7 +705,8 @@
           },
           "attr": {
             "min": 5,
-            "max": 900
+            "max": 900,
+            "step": 1
           },
           "type": "number"
         },
@@ -717,7 +729,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 2000
+            "max": 2000,
+            "step": 1
           },
           "type": "number"
         },
@@ -740,7 +753,8 @@
           },
           "attr": {
             "min": -1,
-            "max": 60
+            "max": 60,
+            "step": 1
           },
           "type": "number"
         },
@@ -761,7 +775,8 @@
           },
           "attr": {
             "min": 100,
-            "max": 500
+            "max": 500,
+            "step": 1
           },
           "type": "number"
         },
@@ -784,7 +799,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 120
+            "max": 120,
+            "step": 1
           },
           "type": "number"
         },
@@ -880,7 +896,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -903,7 +920,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -926,7 +944,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -949,7 +968,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -972,7 +992,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -995,7 +1016,8 @@
           },
           "attr": {
             "min": 10,
-            "max": 50
+            "max": 50,
+            "step": 1
           },
           "type": "number"
         },
@@ -1018,7 +1040,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         }
@@ -1121,7 +1144,8 @@
           },
           "attr": {
             "min": 5,
-            "max": 900
+            "max": 900,
+            "step": 1
           },
           "type": "number"
         },
@@ -1144,7 +1168,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 2000
+            "max": 2000,
+            "step": 1
           },
           "type": "number"
         },
@@ -1167,7 +1192,8 @@
           },
           "attr": {
             "min": 2,
-            "max": 100
+            "max": 100,
+            "step": 1
           },
           "type": "number"
         },
@@ -1190,7 +1216,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 120
+            "max": 120,
+            "step": 1
           },
           "type": "number"
         },
@@ -1286,7 +1313,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1309,7 +1337,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1332,7 +1361,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1355,7 +1385,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1378,7 +1409,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1401,7 +1433,8 @@
           },
           "attr": {
             "min": 10,
-            "max": 50
+            "max": 50,
+            "step": 1
           },
           "type": "number"
         },
@@ -1424,7 +1457,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         }
@@ -1527,7 +1561,8 @@
           },
           "attr": {
             "min": 5,
-            "max": 900
+            "max": 900,
+            "step": 1
           },
           "type": "number"
         },
@@ -1550,7 +1585,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 2000
+            "max": 2000,
+            "step": 1
           },
           "type": "number"
         },
@@ -1573,7 +1609,8 @@
           },
           "attr": {
             "min": 2,
-            "max": 100
+            "max": 100,
+            "step": 1
           },
           "type": "number"
         },
@@ -1596,7 +1633,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 120
+            "max": 120,
+            "step": 1
           },
           "type": "number"
         },
@@ -1692,7 +1730,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1715,7 +1754,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1738,7 +1778,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1761,7 +1802,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1784,7 +1826,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         },
@@ -1807,7 +1850,8 @@
           },
           "attr": {
             "min": 10,
-            "max": 50
+            "max": 50,
+            "step": 1
           },
           "type": "number"
         },
@@ -1830,7 +1874,8 @@
           },
           "attr": {
             "min": 0,
-            "max": 255
+            "max": 255,
+            "step": 1
           },
           "type": "number"
         }
