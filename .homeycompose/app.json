@@ -9,7 +9,7 @@
   },
   "category": "lights",
   "version": "1.2.0",
-  "compatibility": ">=5.0.0",
+  "compatibility": ">=12.9.0",
   "brandColor": "#ff8d00",
   "athomForumDiscussionId": 3834,
   "homeyCommunityTopicId": 167,
