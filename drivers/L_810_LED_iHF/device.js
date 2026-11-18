@@ -7,6 +7,14 @@ const SteinelDevice = require('../../lib/SteinelDevice');
 
 class SteinelL810LED extends SteinelDevice {
 
+  /**
+   * The L 810 LED iHF has no Switch Binary: the root and the lamp endpoint only have Switch Multilevel v4
+   * (device type "Light Dimmer Switch", manual 110056913). On sends 0xFF: the lamp turns on at its last level.
+   */
+  get onoffCommandClass() {
+    return 'SWITCH_MULTILEVEL';
+  }
+
   async onNodeInit() {
     await super.onNodeInit();
     this.registerCapability('dim', 'SWITCH_MULTILEVEL');
