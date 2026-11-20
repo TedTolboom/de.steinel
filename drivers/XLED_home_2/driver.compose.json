@@ -24,7 +24,6 @@
     "productId": [
       6771
     ],
-    "wakeUpInterval": 3600,
     "learnmode": {
       "image": "/drivers/XLED_home_2/assets/learnmode.svg",
       "instruction": {

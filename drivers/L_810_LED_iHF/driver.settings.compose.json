@@ -3,14 +3,14 @@
     "id": "Light_duration",
     "value": 180,
     "label": {
-      "en": "Motion detection ON (s)",
-      "nl": "Bewegingsdetectie AAN tijd (s)",
-      "de": "Bewegungserkennung EIN (s)"
+      "en": "Light duration after motion (s)",
+      "nl": "Lichtduur na beweging (s)",
+      "de": "Leuchtdauer nach Bewegung (s)"
     },
     "hint": {
-      "en": "Duration of light switched on after motion detection.\nDefault: 180 s\nRange: 5 - 900",
-      "nl": "Tijdsduur waarin het licht ingeschakeld is na bewegingsdetectie.\nStandaard: 180 s\nBereik: 5 - 900",
-      "de": "Einschaltdauer des Lichts nach der Bewegungserkennung.\nStandard: 180 s\nBereich: 5 - 900"
+      "en": "How long the light stays on after the last motion.\nDefault: 180 s\nRange: 5 - 900\nThe motion alarm in Homey does not follow this setting: it turns off about 5 seconds after the last motion.",
+      "nl": "Hoe lang het licht aan blijft na de laatste beweging.\nStandaard: 180 s\nBereik: 5 - 900\nHet bewegingsalarm in Homey volgt deze instelling niet: dat gaat ongeveer 5 seconden na de laatste beweging uit.",
+      "de": "Wie lange das Licht nach der letzten Bewegung eingeschaltet bleibt.\nStandard: 180 s\nBereich: 5 - 900\nDer Bewegungsalarm in Homey folgt dieser Einstellung nicht: er geht etwa 5 Sekunden nach der letzten Bewegung aus."
     },
     "zwave": {
       "index": 1,
@@ -140,12 +140,14 @@
     "id": "slave_mode",
     "value": "2",
     "label": {
-      "en": "Disable local control",
-      "de": "Deaktiviere lokale Steuerung"
+      "en": "Light behaviour",
+      "nl": "Lampgedrag",
+      "de": "Leuchtenverhalten"
     },
     "hint": {
-      "en": "Pas deze optie met beleid toe\nLees voor gebruik van deze optie de handleiding",
-      "de": "Damit ist es möglich den Bewegungsmelder zu deaktivieren."
+      "en": "Normal: the device switches the light with its own sensors and reports motion to Homey.\nExternal control: the light only follows Z-Wave commands (Homey flows); the own sensor no longer switches it, motion is still reported.\nGateway check: with external control the device returns to normal mode when Homey is unreachable for 2 minutes; in normal mode the lamp signals a lost connection.\nPermanently on: the light stays on (for use with a wall switch).\nRead the manual before you change this.",
+      "nl": "Normaal: het apparaat schakelt het licht met de eigen sensoren en meldt beweging aan Homey.\nExterne aansturing: het licht volgt alleen Z-Wave-commando's (Homey-flows); de eigen sensor schakelt het niet meer, beweging wordt nog wel gemeld.\nGateway-controle: bij externe aansturing gaat het apparaat terug naar normaal als Homey 2 minuten onbereikbaar is; in de normale modus signaleert de lamp een verbroken verbinding.\nPermanent aan: het licht blijft aan (voor gebruik met een wandschakelaar).\nLees de handleiding voordat je dit wijzigt.",
+      "de": "Normal: das Gerät schaltet das Licht mit den eigenen Sensoren und meldet Bewegung an Homey.\nExterne Steuerung: das Licht folgt nur Z-Wave-Befehlen (Homey-Flows); der eigene Sensor schaltet es nicht mehr, Bewegung wird weiterhin gemeldet.\nGateway-Prüfung: bei externer Steuerung kehrt das Gerät in den Normalbetrieb zurück, wenn Homey 2 Minuten nicht erreichbar ist; im Normalbetrieb signalisiert die Leuchte eine unterbrochene Verbindung.\nDauerhaft ein: das Licht bleibt eingeschaltet (für einen Wandschalter).\nLies vor einer Änderung die Bedienungsanleitung."
     },
     "zwave": {
       "index": 9,
@@ -156,35 +158,40 @@
         "id": "0",
         "label": {
           "en": "Normal mode",
-          "de": "Normal Modus"
+          "nl": "Normale modus",
+          "de": "Normalbetrieb"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "Slave mode without gateway checking",
-          "de": "Slave Modus ohne Gateway-Überprüfung"
+          "en": "External control, without gateway check",
+          "nl": "Externe aansturing, zonder gateway-controle",
+          "de": "Externe Steuerung, ohne Gateway-Prüfung"
         }
       },
       {
         "id": "2",
         "label": {
-          "en": "Normal mode with lifeline error signalisation",
-          "de": "Normalbetrieb mit Lifeline-Fehlersignalisierung"
+          "en": "Normal mode, signal a lost connection (default)",
+          "nl": "Normale modus, verbroken verbinding signaleren (standaard)",
+          "de": "Normalbetrieb, Verbindungsverlust signalisieren (Standard)"
         }
       },
       {
         "id": "3",
         "label": {
-          "en": "Slave mode with gateway checking",
-          "de": "Slave Modus mit Gateway-Überprüfung"
+          "en": "External control, with gateway check",
+          "nl": "Externe aansturing, met gateway-controle",
+          "de": "Externe Steuerung, mit Gateway-Prüfung"
         }
       },
       {
         "id": "4",
         "label": {
-          "en": "Stupid mode - lamp permanently on",
-          "de": "Dumm Modus - Lampe dauerhaft eingeschaltet"
+          "en": "Permanently on",
+          "nl": "Permanent aan",
+          "de": "Dauerhaft ein"
         }
       }
     ],

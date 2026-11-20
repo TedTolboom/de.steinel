@@ -24,7 +24,6 @@
     "productId": [
       6772
     ],
-    "wakeUpInterval": 3600,
     "learnmode": {
       "image": "/drivers/RS_LED_D2/assets/learnmode.svg",
       "instruction": {

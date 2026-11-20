@@ -35,7 +35,6 @@
     "productId": [
       6773
     ],
-    "wakeUpInterval": 3600,
     "learnmode": {
       "image": "/drivers/L_810_LED_iHF/assets/learnmode.svg",
       "instruction": {
