@@ -4,5 +4,10 @@
   },
   "1.2.0": {
     "en": "Update to SDK3"
+  },
+  "1.3.0": {
+    "en": "Requires Homey 12.9.0. Fixed: on / off of the L 810 LED iHF. Fixed: the app flow cards Turn on / off failed and The motion alarm is on checked the wrong device; they are replaced by the standard Homey cards of the device, existing flows keep working. Motion and luminance triggers only run on a change. Clearer light behaviour and light duration settings, and pairing instructions for the IS 140-2.",
+    "nl": "Vereist Homey 12.9.0. Opgelost: aan / uit van de L 810 LED iHF. Opgelost: de app-flowkaarten Zet aan / uit faalden en De bewegingsmelder is aan controleerde het verkeerde apparaat; ze zijn vervangen door de standaard Homey-kaarten van het apparaat, bestaande flows blijven werken. Bewegings- en helderheidstriggers gaan alleen nog af bij een verandering. Duidelijkere instellingen voor lampgedrag en lichtduur, en koppelinstructies voor de IS 140-2.",
+    "de": "Erfordert Homey 12.9.0. Behoben: Ein / Aus der L 810 LED iHF. Behoben: die App-Flowkarten Einschalten / Ausschalten schlugen fehl und Der Bewegungs-Alarm ist an prüfte das falsche Gerät; sie sind durch die Standard-Homey-Karten des Geräts ersetzt, bestehende Flows funktionieren weiter. Bewegungs- und Helligkeits-Trigger lösen nur noch bei einer Änderung aus. Klarere Einstellungen für Leuchtenverhalten und Leuchtdauer, und Anlernanleitung für die IS 140-2."
   }
 }
