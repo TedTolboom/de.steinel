@@ -1,0 +1,3 @@
+Leuchten und Bewegungsmelder von Steinel schalten sich ein, sobald jemand vorbeigeht. Mit dieser App arbeiten sie auch mit dem Rest deines Zuhauses zusammen. Lass die Außenleuchte an der Haustür das Licht im Flur einschalten, erhalte eine Benachrichtigung, wenn sich nachts im Garten etwas bewegt, oder nutze die gemessene Helligkeit, um die Vorhänge zu schließen, wenn es dunkel wird.
+
+Du kannst die Leuchten auch über Homey schalten und für jedes Gerät wählen, wie viel es selbst übernimmt: selbst auf Bewegung reagieren oder nur deinen Flows folgen. Die App unterstützt die Z-Wave-Versionen von IS 140-2, L 810 LED iHF, RS LED D2 und XLED home 2.
