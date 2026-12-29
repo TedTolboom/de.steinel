@@ -6,7 +6,9 @@
     "en": "Steinel Z-wave"
   },
   "description": {
-    "en": "Adds support for Steinel SmartHome products"
+    "en": "Let light respond to motion",
+    "nl": "Laat licht reageren op beweging",
+    "de": "Licht, das auf Bewegung reagiert"
   },
   "category": "lights",
   "version": "1.3.0",
@@ -14,7 +16,7 @@
   "brandColor": "#ff8d00",
   "athomForumDiscussionId": 3834,
   "homeyCommunityTopicId": 167,
-  "support": "https://homey.app/a/de.steinel/",
+  "support": "https://community.homey.app/t/167",
   "platforms": [
     "local"
   ],
