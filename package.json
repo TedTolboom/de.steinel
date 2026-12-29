@@ -13,7 +13,7 @@
 	"scripts": {
 		"lint": "eslint .",
 		"start": "homey app run",
-		"validate": "homey app validate --level publish"
+		"validate": "homey app validate --level verified"
 	},
 	"repository": {
 		"type": "git",
