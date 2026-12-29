@@ -23,6 +23,7 @@
   "connectivity": [ "zwave" ],
   "images": {
     "large": "/drivers/L_810_LED_iHF/assets/images/large.png",
+    "xlarge": "/drivers/L_810_LED_iHF/assets/images/xlarge.png",
     "small": "/drivers/L_810_LED_iHF/assets/images/small.png"
   },
   "zwave": {
@@ -35,7 +36,6 @@
     "productId": [
       6773
     ],
-    "wakeUpInterval": 3600,
     "learnmode": {
       "image": "/drivers/L_810_LED_iHF/assets/learnmode.svg",
       "instruction": {

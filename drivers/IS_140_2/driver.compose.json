@@ -12,6 +12,7 @@
   "connectivity": [ "zwave" ],
   "images": {
     "large": "/drivers/IS_140_2/assets/images/large.png",
+    "xlarge": "/drivers/IS_140_2/assets/images/xlarge.png",
     "small": "/drivers/IS_140_2/assets/images/small.png"
   },
   "zwave": {
@@ -24,11 +25,10 @@
     "productId": [
       6770
     ],
-    "wakeUpInterval": 3600,
     "learnmode": {
       "image": "/drivers/IS_140_2/assets/learnmode.svg",
       "instruction": {
-        "en": "Inclusion = Add\r\n\r\nTo start the motion detector's inclusion mode, turn the device's control dial (E) to \"Set\" and back to \"0\" within 5 seconds.\r\n\\r\n4) To put the device into inclusion mode, turn the device's control dial (E) to \"Set\" and back to \"0\" within 5 seconds. The status LED (F) lights up to show that this mode is selected.\r\n5) The app displays a confirmation message once inclusion has been successfully completed.",
+        "en": "Inclusion = Add\n\nTo start the inclusion mode, turn the control dial (E) to \"Set\" and back to \"0\" (the middle position, not the left end) within 5 seconds. The status LED (F) lights up to show that this mode is selected.\n\nInclude the device close to Homey; it can be mounted at its place afterwards.\nAlready included in another Z-Wave network? Exclude it first, or reset it: turn the control dial to \"Set\" and then to \"Reset\" within 5 seconds.",
         "de": "Inklusion = Hinzufügen\r\n\r\n Um den Inklusionsmodus des Bewegungsmelders zu starten, drehe den Drehregler (E) auf \"Set\" und zurück zu  \"0\" innerhalb 5 Sekunden."
       }
     },
