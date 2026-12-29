@@ -12,6 +12,7 @@
   "connectivity": [ "zwave" ],
   "images": {
     "large": "/drivers/RS_LED_D2/assets/images/large.png",
+    "xlarge": "/drivers/RS_LED_D2/assets/images/xlarge.png",
     "small": "/drivers/RS_LED_D2/assets/images/small.png"
   },
   "zwave": {

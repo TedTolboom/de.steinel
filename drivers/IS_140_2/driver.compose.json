@@ -12,6 +12,7 @@
   "connectivity": [ "zwave" ],
   "images": {
     "large": "/drivers/IS_140_2/assets/images/large.png",
+    "xlarge": "/drivers/IS_140_2/assets/images/xlarge.png",
     "small": "/drivers/IS_140_2/assets/images/small.png"
   },
   "zwave": {

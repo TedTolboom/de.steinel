@@ -12,6 +12,7 @@
   "connectivity": [ "zwave" ],
   "images": {
     "large": "/drivers/XLED_home_2/assets/images/large.png",
+    "xlarge": "/drivers/XLED_home_2/assets/images/xlarge.png",
     "small": "/drivers/XLED_home_2/assets/images/small.png"
   },
   "zwave": {

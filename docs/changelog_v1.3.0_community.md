@@ -36,6 +36,7 @@ working**. Use the standard cards when you build or edit a flow.
 ### Other
 
 - Updated to the latest Homey Z-Wave driver library and Node.js 22.
+- New device images and icons.
 - Pairing instructions of the IS 140-2: the dial goes from *Set* back to *0* (the middle position, not the left end).
 
 Feedback is welcome in this topic, especially from owners of the **L 810 LED iHF**.

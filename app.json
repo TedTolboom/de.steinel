@@ -198,6 +198,7 @@
       ],
       "images": {
         "large": "/drivers/IS_140_2/assets/images/large.png",
+        "xlarge": "/drivers/IS_140_2/assets/images/xlarge.png",
         "small": "/drivers/IS_140_2/assets/images/small.png"
       },
       "zwave": {
@@ -632,6 +633,7 @@
       ],
       "images": {
         "large": "/drivers/L_810_LED_iHF/assets/images/large.png",
+        "xlarge": "/drivers/L_810_LED_iHF/assets/images/xlarge.png",
         "small": "/drivers/L_810_LED_iHF/assets/images/small.png"
       },
       "zwave": {
@@ -1077,6 +1079,7 @@
       ],
       "images": {
         "large": "/drivers/RS_LED_D2/assets/images/large.png",
+        "xlarge": "/drivers/RS_LED_D2/assets/images/xlarge.png",
         "small": "/drivers/RS_LED_D2/assets/images/small.png"
       },
       "zwave": {
@@ -1500,6 +1503,7 @@
       ],
       "images": {
         "large": "/drivers/XLED_home_2/assets/images/large.png",
+        "xlarge": "/drivers/XLED_home_2/assets/images/xlarge.png",
         "small": "/drivers/XLED_home_2/assets/images/small.png"
       },
       "zwave": {
